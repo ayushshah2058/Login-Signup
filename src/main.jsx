@@ -4,6 +4,7 @@ import './index.css'
 import App from './App.jsx'
 import { BrowserRouter, Route, Routes } from 'react-router'
 import Signup from './Pages/signup.jsx'
+import Login from './Pages/login.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -11,6 +12,7 @@ createRoot(document.getElementById('root')).render(
         <Routes>
           <Route path='/' element={<App/>}/>
           <Route path='/signup' element={<Signup/>}/>
+          <Route path='/login' element={<Login/>}/>
         </Routes>
      </BrowserRouter>
   </StrictMode>,
